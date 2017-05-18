@@ -1,6 +1,6 @@
 ##### By using our API, you hereby accepted the following terms and conditions:
 
-This API has no affiliation with Gamefreak, Nintendo or any other companies that own the rights to it.
+This API has no affiliation with Nintendo or any other companies that own the rights to it.
 
 Other reports collected by the respective companies that own the rights are not our responsibility.
 
